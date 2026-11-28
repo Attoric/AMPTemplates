@@ -1,0 +1,12 @@
+[
+    {
+        "UpdateStageName": "Validate IslePilot Before Start",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"if [ \\\"$1\\\" != Gateway ]; then printf \\\"%s\\n\\\" \\\"IslePilot is supported only on Gateway. Disable IslePilot for Isla Spiro.\\\" >&2; exit 1; fi; if [ ! -f \\\"$2\\\" ] || [ ! -r \\\"$2\\\" ] || [ ! -s \\\"$2\\\" ]; then printf \\\"%s\\n\\\" \\\"IslePilot library is missing or unreadable. Run Update before starting.\\\" >&2; exit 1; fi\" islepilot-check \"{{MapName}}\" \"{{$FullBaseDir}}TheIsle/Binaries/Linux/libisleplugin.so\"",
+        "UpdateSourceConditionSetting": "IslePilotPreload",
+        "UpdateSourceConditionValue": "libisleplugin.so",
+        "SkipOnFailure": false
+    }
+]

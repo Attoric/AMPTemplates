@@ -50,7 +50,7 @@
         "UpdateSourceArgs": "libisleplugin.so",
         "UpdateSourceTarget": "{{$FullBaseDir}}TheIsle/Binaries/Linux/",
         "UpdateSourceConditionSetting": "IslePilotPreload",
-        "UpdateSourceConditionValue": "./TheIsle/Binaries/Linux/libisleplugin.so",
+        "UpdateSourceConditionValue": "libisleplugin.so",
         "OverwriteExistingFiles": true,
         "SkipOnFailure": false
     }
