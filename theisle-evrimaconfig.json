@@ -36,6 +36,22 @@
         "EnumValues": {}
     },
     {
+        "DisplayName": "Enable IslePilot",
+        "Category": "The Isle:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Enable IslePilot for native Linux on Gateway. Stop the server, run Update, then start it. Disable this before starting Isla Spiro. Disabling and restarting retains the plugin files and data. Use AMP for start, stop, and restart.",
+        "Keywords": "islepilot,plugin,linux,preload",
+        "FieldName": "IslePilotPreload",
+        "InputType": "checkbox",
+        "ParamFieldName": "IslePilotPreload",
+        "IncludeInCommandLine": false,
+        "DefaultValue": "",
+        "EnumValues": {
+            "False": "",
+            "True": "libisleplugin.so"
+        }
+    },
+    {
         "DisplayName": "Server Map/Branch",
         "Category": "The Isle:stadia_controller",
         "Subcategory": "Server:dns:1",
